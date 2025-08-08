@@ -1,0 +1,29 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE configs
+.vscode/
+.idea/
+
+# Python virtual env
+venv/
+__pycache__/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+
+# AWS CLI credentials
+.aws/
+
+# Node.js
+node_modules/
+
+# Logs
+*.log
+
+# Misc
+*.bak
